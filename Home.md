@@ -1,4 +1,4 @@
-Welcome to the Unix-shell-programming-16CS33 wiki!
+![](https://user-images.githubusercontent.com/43500317/45919528-5dafe780-beb4-11e8-93a5-1fcfff945df9.png)Welcome to the Unix-shell-programming-16CS33 wiki!
 NAME
        ping, ping6 - send ICMP ECHO_REQUEST to network hosts
 
