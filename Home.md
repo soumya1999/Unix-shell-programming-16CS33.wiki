@@ -1,47 +1,51 @@
 Welcome to the Unix-shell-programming-16CS33 wiki!
-NAME
-       ping, ping6 - send ICMP ECHO_REQUEST to network hosts
+# Command:ping6
+OPTIONS:
+# 1)-l option:
 
-SYNOPSIS
-       ping  [-aAbBdDfhLnOqrRUvV]  [-c count] [-F flowlabel] [-i interval] [-I
-       interface] [-l  preload]  [-m  mark]  [-M  pmtudisc_option]  [-N  node‐
-       info_option] [-w deadline] [-W timeout] [-p pattern] [-Q tos] [-s pack‐
-       etsize] [-S sndbuf] [-t ttl] [-T timestamp option] [hop  ...]  destina‐
-       tion
+  -l preload
 
-DESCRIPTION
-       ping uses the ICMP protocol's mandatory ECHO_REQUEST datagram to elicit
-       an ICMP ECHO_RESPONSE from a host or gateway.   ECHO_REQUEST  datagrams
-       (``pings'')  have  an  IP and ICMP header, followed by a struct timeval
-       and then an arbitrary number of ``pad'' bytes  used  to  fill  out  the
-       packet.
+  Description:If preload is specified, ping sends that many packets not  wait‐
+  ing for reply.  Only the super-user may select preload more than 3.
 
-       ping6  is  IPv6  version  of  ping,  and can also send Node Information
-       Queries (RFC4620).  Intermediate hops may not be allowed, because  IPv6
-       source routing was deprecated (RFC5095).
+  Output:
 
-OPTIONS
-       -l preload
-              If preload is specified, ping sends that many packets not  wait‐
-              ing for reply.  Only the super-user may select preload more than
-              3.
+# 2)-L option:
 
-       -L     Suppress loopback of multicast packets.  This flag only  applies
-              if the ping destination is a multicast address.
+  -L    
+ 
+  Description:Suppress loopback of multicast packets.  This flag only  applies
+  if the ping destination is a multicast address.
 
-       -m mark
-              use  mark to tag the packets going out. This is useful for vari‐
-              ety of reasons within the kernel such as using policy routing to
-              select specific outbound processing.
+  Output:
 
-       -M pmtudisc_opt
-              Select  Path  MTU  Discovery  strategy.   pmtudisc_option may be
-              either do (prohibit fragmentation, even  local  one),  want  (do
-              PMTU  discovery, fragment locally when packet size is large), or
-              dont (do not set DF flag).
+# 3)-m option:
 
-       -N nodeinfo_option
-              ping6 only.  Send ICMPv6  Node  Information  Queries  (RFC4620),
+  -m mark
+
+  Description: use  mark to tag the packets going out. This is useful for vari‐
+  ety of reasons within the kernel such as using policy routing to
+  select specific outbound processing.
+
+  Output:
+
+# 4)-M option:
+
+  -M pmtudisc_opt
+
+   Description:Select  Path  MTU  Discovery  strategy.   pmtudisc_option may be
+   either do (prohibit fragmentation, even  local  one),  want  (do
+   PMTU  discovery, fragment locally when packet size is large), or
+   dont (do not set DF flag).
+
+   Output:
+
+
+# 5)-N option:
+
+  -N nodeinfo_option
+
+   Description:ping6 only.  Send ICMPv6  Node  Information  Queries  (RFC4620),
               instead of Echo Request.
 
               help   Show help for NI support.
@@ -56,7 +60,7 @@ OPTIONS
 
                      ipv6-sitelocal
                             Request IPv6 site-local addresses.
+  Output:
 
 
-![screenshot from 2018-09-23 19-23-40](https://user-images.githubusercontent.com/43500317/45928767-a1632980-bf66-11e8-9d3b-ef4a43fa6f7a.png)
-![screenshot from 2018-09-23 19-30-09](https://user-images.githubusercontent.com/43500317/45928842-92c94200-bf67-11e8-86af-b84cf78f2d55.png)
+
