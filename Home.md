@@ -27,7 +27,8 @@ OPTIONS:
   ety of reasons within the kernel such as using policy routing to
   select specific outbound processing.
 
-  Output:
+  Output:![screenshot 3 2](https://user-images.githubusercontent.com/43500317/46099079-7c2f1f00-c1e3-11e8-8000-6208f8b01f44.png)
+
 
 # 4)-M option:
 
