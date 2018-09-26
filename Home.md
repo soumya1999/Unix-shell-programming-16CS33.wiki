@@ -8,7 +8,8 @@ OPTIONS:
   Description:If preload is specified, ping sends that many packets not  wait‐
   ing for reply.  Only the super-user may select preload more than 3.
 
-  Output:![screenshot 6 2](https://user-images.githubusercontent.com/43500317/46099254-ea73e180-c1e3-11e8-89d9-6eb09aa4d3e2.png)
+  Output:
+![screenshot 6 2](https://user-images.githubusercontent.com/43500317/46099254-ea73e180-c1e3-11e8-89d9-6eb09aa4d3e2.png)
 
 
 # 2)-L option:
