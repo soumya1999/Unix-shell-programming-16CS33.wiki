@@ -62,7 +62,8 @@ OPTIONS:
 
                      ipv6-sitelocal
                             Request IPv6 site-local addresses.
-  Output:
+  Output:![screenshot 4 2](https://user-images.githubusercontent.com/43500317/46099185-c912f580-c1e3-11e8-8aa7-61c762e3de45.png)
+
 
 
 
