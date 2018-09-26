@@ -39,7 +39,8 @@ OPTIONS:
    PMTU  discovery, fragment locally when packet size is large), or
    dont (do not set DF flag).
 
-   Output:
+   Output:![screenshot 3 3](https://user-images.githubusercontent.com/43500317/46099143-a680dc80-c1e3-11e8-8d5d-e04aec83dd01.png)
+
 
 
 # 5)-N option:
