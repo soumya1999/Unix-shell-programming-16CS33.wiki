@@ -18,7 +18,8 @@ OPTIONS:
   Description:Suppress loopback of multicast packets.  This flag only  applies
   if the ping destination is a multicast address.
 
-  Output:
+  Output:![screenshot 7 2](https://user-images.githubusercontent.com/43500317/46099291-05deec80-c1e4-11e8-8b36-81c1bea32b30.png)
+
 
 # 3)-m option:
 
